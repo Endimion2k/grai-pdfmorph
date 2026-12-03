@@ -1,0 +1,13 @@
+build/
+dist/
+release/
+.buildenv/
+.venv/
+__pycache__/
+*.pyc
+tesseract/
+exemple/
+_reconstructie/
+ISTORIC.md
+rebrand.py
+rebrand_grai.py
